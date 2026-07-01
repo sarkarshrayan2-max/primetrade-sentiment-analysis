@@ -1,0 +1,6 @@
+classification,trade_count_long,trade_count_short,total_volume_usd_long,total_volume_usd_short,long_trade_share_pct,long_volume_share_pct
+Extreme Fear,7005.0,3174.0,42461713.38,13932592.87,68.82,75.29
+Fear,17824.0,10887.0,166006836.42,72335082.91,62.08,69.65
+Neutral,10222.0,6353.0,48163197.56,26611622.53,61.67,64.41
+Greed,8544.0,11664.0,94153051.47,46918524.63,42.28,66.74
+Extreme Greed,6300.0,7663.0,29386636.08,25687039.64,45.12,53.36

@@ -1,0 +1,6 @@
+classification,sentiment_days,avg_daily_trades,median_daily_trades,avg_daily_volume_usd,median_daily_volume_usd,avg_daily_realized_pnl,median_daily_realized_pnl,avg_daily_win_rate,profitable_days,profitable_day_rate
+Extreme Fear,14,1528.57,1097.5,8177447.25,6908174.76,52793.59,22561.74,65.44,9,64.29
+Fear,91,679.53,88.0,5311261.43,488904.19,36891.82,1412.31,88.07,67,73.63
+Neutral,67,562.48,50.0,2690180.05,403002.8,19297.32,1818.57,79.38,45,67.16
+Greed,193,260.64,47.0,1495246.09,207990.8,11140.57,678.48,81.3,140,72.54
+Extreme Greed,114,350.81,133.0,1091799.69,488383.25,23817.29,3127.54,88.65,100,87.72

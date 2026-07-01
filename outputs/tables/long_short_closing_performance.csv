@@ -1,0 +1,11 @@
+classification,position_side,realized_trades,total_pnl,average_pnl,median_pnl,win_rate
+Extreme Fear,Long,6241,506752.79,81.2,12.23,84.65
+Extreme Fear,Short,3117,384638.54,123.4,2.77,70.58
+Fear,Long,17260,1432581.92,83.0,6.69,89.89
+Fear,Short,9212,1914986.46,207.88,7.96,86.25
+Neutral,Long,9985,527788.16,52.86,3.5,86.2
+Neutral,Short,5849,554558.43,94.81,7.7,77.67
+Greed,Long,7963,711490.52,89.35,7.04,86.68
+Greed,Short,11319,624923.4,55.21,2.78,68.88
+Extreme Greed,Long,7185,444316.0,61.84,10.32,88.78
+Extreme Greed,Short,6489,188221.27,29.01,4.52,85.96

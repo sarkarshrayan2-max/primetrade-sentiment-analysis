@@ -1,0 +1,6 @@
+classification,total_accounts,profitable_accounts,loss_making_accounts,total_net_pnl,total_positive_account_pnl,total_negative_account_pnl,top_5_net_pnl,top_5_share_of_positive_pnl_pct,other_accounts_net_pnl
+Extreme Fear,30,21,9,739110.25,1026816.35,-287706.1,826630.71,80.5,-87520.46
+Fear,32,26,6,3357155.44,3453968.61,-96813.16,2634991.59,76.29,722163.85
+Neutral,29,21,8,1292920.68,1423004.9,-130084.22,1079963.8,75.89,212956.88
+Greed,31,27,4,2150129.27,2637819.51,-487690.23,1735452.83,65.79,414676.44
+Extreme Greed,28,26,2,2715171.31,2774589.56,-59418.25,2048345.82,73.83,666825.49

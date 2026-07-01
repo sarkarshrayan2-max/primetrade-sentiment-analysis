@@ -1,0 +1,11 @@
+comparison,n_a,n_b,median_a,median_b,mann_whitney_u,raw_p_value,rank_biserial_effect,holm_adjusted_p_value,significant_after_holm
+Greed vs Extreme Greed,193,114,3041.2633,7500.4267,8048.0,0.0001,-0.2684,0.0008,True
+Neutral vs Extreme Greed,67,114,3436.2776,7500.4267,2834.0,0.0038,-0.2579,0.0342,True
+Fear vs Extreme Greed,91,114,4959.8297,7500.4267,4272.0,0.0301,-0.1764,0.241,False
+Extreme Fear vs Extreme Greed,14,114,3161.278,7500.4267,603.0,0.1375,-0.2444,0.9628,False
+Fear vs Greed,91,193,4959.8297,3041.2633,9592.0,0.209,0.0923,1.0,False
+Fear vs Neutral,91,67,4959.8297,3436.2776,3328.0,0.3249,0.0917,1.0,False
+Extreme Fear vs Fear,14,91,3161.278,4959.8297,565.0,0.4996,-0.113,1.0,False
+Extreme Fear vs Neutral,14,67,3161.278,3436.2776,444.0,0.7592,-0.0533,1.0,False
+Extreme Fear vs Greed,14,193,3161.278,3041.2633,1291.0,0.7832,-0.0444,1.0,False
+Neutral vs Greed,67,193,3436.2776,3041.2633,6485.0,0.9714,0.003,1.0,False

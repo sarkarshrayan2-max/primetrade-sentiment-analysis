@@ -1,0 +1,6 @@
+classification,total_trades,median_trade_size_usd,average_trade_size_usd,p75_trade_size_usd,total_volume_usd,total_fees_usd,median_fee_usd,average_fee_usd,fee_per_1000_usd_volume
+Extreme Fear,21400,766.15,5349.73,2329.97,114484261.44,23888.63,0.12,1.12,0.21
+Fear,61837,735.96,7816.11,2499.97,483324789.79,92456.95,0.12,1.5,0.19
+Neutral,37686,547.66,4782.73,1994.2,180242063.08,39374.27,0.09,1.04,0.22
+Greed,50303,555.0,5736.88,2100.7,288582494.72,63098.69,0.08,1.25,0.22
+Extreme Greed,39992,500.05,3112.25,1882.84,124465164.57,27030.67,0.06,0.68,0.22
